@@ -84,7 +84,7 @@ Berdasarkan praktikum yang dilakukan, indeks dapat membantu proses pencarian dat
 
 ## File Pengumpulan
 - `akademik_p10.sql` – File database dan query praktikum.
-- Video Praktikum (Google Drive): [Masukkan link Google Drive di sini]
+- Video Praktikum (Google Drive): [https://drive.google.com/drive/folders/16gqkFVcbkWDID-vs0IGdPkqBgGY6ilxh?usp=sharing]
 
 ---
 **Mata Kuliah:** Praktikum Basis Data  
